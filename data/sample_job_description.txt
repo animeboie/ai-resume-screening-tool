@@ -1,0 +1,31 @@
+Sample Job Description - Senior Python Developer
+
+Company: TechInnovate Solutions
+Position: Senior Python Developer
+Location: Remote/Hybrid
+
+Job Requirements:
+- 3+ years of Python development experience
+- Strong experience with Django or Flask frameworks
+- Knowledge of database systems (PostgreSQL, MySQL)
+- Experience with cloud platforms (AWS preferred)
+- Familiarity with Docker and containerization
+- Knowledge of Git version control
+- Experience with REST API development
+- Agile/Scrum methodology experience
+- Strong problem-solving skills
+
+Preferred Qualifications:
+- Experience with React or other frontend frameworks
+- Knowledge of machine learning libraries (scikit-learn, pandas)
+- AWS certification
+- Experience with CI/CD pipelines
+- Bachelor's degree in Computer Science or related field
+
+Responsibilities:
+- Design and develop scalable Python applications
+- Build and maintain REST APIs
+- Collaborate with cross-functional teams
+- Code review and mentoring junior developers
+- Participate in agile development processes
+- Deploy and maintain applications on cloud platforms

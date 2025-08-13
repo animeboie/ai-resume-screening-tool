@@ -1,0 +1,25 @@
+John Smith
+Software Engineer
+Email: john.smith@email.com
+Phone: (555) 123-4567
+
+EXPERIENCE:
+Software Engineer at TechCorp (2020-2024) - 4 years of experience
+- Developed web applications using Python and Django
+- Worked with JavaScript, HTML, and CSS
+- Used Git for version control
+- Experience with MySQL databases
+
+Junior Developer at StartupCo (2018-2020) - 2 years
+- Built REST APIs using Node.js
+- Frontend development with React
+- Agile development experience
+
+EDUCATION:
+Bachelor of Computer Science, State University (2018)
+
+SKILLS:
+Programming: Python, JavaScript, Java
+Web: HTML, CSS, React, Django
+Database: MySQL, PostgreSQL
+Tools: Git, Docker
